@@ -196,7 +196,7 @@ class RoomFocusSessionRepository(
         nowElapsedRealtimeMs: Long,
         bootCount: Int,
     ): Long {
-        val session = dao.getById(id) ?: return EMERGENCY_EXIT_DELAY_MS
+        val session = dao.getById(id) ?: return StrictSessionCalculations.EMERGENCY_EXIT_DELAY_MS
         return StrictSessionCalculations.emergencyExitRemainingMillis(
             requestedAtElapsedRealtimeMs = session.emergencyExitRequestedElapsedRealtimeMs,
             requestBootCount = session.emergencyExitBootCount,

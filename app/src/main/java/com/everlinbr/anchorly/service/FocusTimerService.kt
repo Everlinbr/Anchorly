@@ -77,11 +77,12 @@ class FocusTimerService : Service() {
         val nowElapsed = SystemClock.elapsedRealtime()
         val bootCount = SystemBootInfo.currentBootCount(this)
         sessions.recoverAfterBoot(nowElapsed, bootCount)
-        var session = sessions.getActiveSession()
-        if (session == null || !session.isRunning) {
+        val activeSession = sessions.getActiveSession()
+        if (activeSession == null || !activeSession.isRunning) {
             stopForeground(STOP_FOREGROUND_REMOVE)
             return
         }
+        var session: FocusSession = activeSession
         if (requestedSessionId != null && requestedSessionId != session.id) {
             stopForeground(STOP_FOREGROUND_REMOVE)
             return

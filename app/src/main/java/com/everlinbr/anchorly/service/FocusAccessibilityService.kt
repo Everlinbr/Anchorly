@@ -6,6 +6,7 @@ import android.view.accessibility.AccessibilityNodeInfo
 import android.content.Intent
 import android.os.SystemClock
 import com.everlinbr.anchorly.AnchorlyApplication
+import com.everlinbr.anchorly.ui.BlockActivity
 import com.everlinbr.anchorly.data.model.BlockRule
 import com.everlinbr.anchorly.domain.LimitCalculations
 import kotlinx.coroutines.CoroutineScope

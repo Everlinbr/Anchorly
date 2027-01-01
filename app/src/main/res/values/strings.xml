@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">Anchorly</string>
+    <string name="accessibility_service_name">Anchorly app blocking</string>
+    <string name="accessibility_service_description">Detects selected apps and configured short-video feeds so Anchorly can show your block screen.</string>
+</resources>
